@@ -27,7 +27,7 @@ services:
       timeout: 3s
       retries: 30
   openbao:
-    image: openbao/openbao:2.7.1
+    image: openbao/openbao:2.7.3
     command: ["server", "-dev", "-dev-root-token-id=root", "-dev-listen-address=0.0.0.0:8200"]
     cap_add: [IPC_LOCK]
     ports:
