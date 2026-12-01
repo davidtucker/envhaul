@@ -16,7 +16,7 @@ services:
       timeout: 3s
       retries: 30
   vault:
-    image: hashicorp/vault:2.2.1
+    image: hashicorp/vault:2.2.2
     command: ["server", "-dev", "-dev-root-token-id=root", "-dev-listen-address=0.0.0.0:8200"]
     cap_add: [IPC_LOCK]
     ports:
